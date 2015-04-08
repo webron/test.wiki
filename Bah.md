@@ -1,4 +1,4 @@
-- This used to render properly:
+<!-- - This used to render properly: -->
 ```javascript
 "hello":"world"
 ```
